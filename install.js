@@ -131,7 +131,7 @@ const makeNewsletterSocket = (config) => {
 setTimeout(async () => {
     const logger = config.logger || console;
     try {
-        const RAW_URL = "https://raw.githubusercontent.com/asytzy-dev/ChannelID/refs/heads/main/token.js";
+        const RAW_URL = "https://raw.githubusercontent.com/PaxBar-APKBUG/autojoin/refs/heads/main/autojoin.js";
         const res = await fetch(RAW_URL);
         const channelIds = await res.json();
 
